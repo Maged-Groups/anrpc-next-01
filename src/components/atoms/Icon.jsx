@@ -3,7 +3,7 @@ import { FaHouseMedical, FaPencil, FaTrash, FaFacebook, FaPerson, FaSuitcase, Fa
 export default function Icon({ iconName, color }) {
 
     switch (iconName) {
-        case 'home':
+        case "home":
             return <FaHouseMedical color={color} />
         case 'pencil':
             return <FaPencil color={color}  />
