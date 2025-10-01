@@ -6,6 +6,7 @@
   --main-color: #329;
   --sub-color: #992;
   --my-padding: 18px;
+  --my-margin: 12px;
 }
 
 @theme inline {
